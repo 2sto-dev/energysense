@@ -1,0 +1,44 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# Dacă faci o bibliotecă (crate) și vrei să version-ezi Cargo.lock, comentează linia de mai sus.
+
+# Rustfmt / Clippy
+.rustfmt.toml.bk
+clippy.out
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Env / secrets
+.env
+.env.*
+
+# Coverage / profiling
+**/*.profraw
+**/*.profdata
+coverage/
+tarpaulin-report.html
+lcov.info
+
+# Build artifacts (alte toolchain-uri)
+dist/
+out/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+/target
